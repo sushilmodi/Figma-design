@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Page</title>
+
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 30px;
+            background: white;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .btn {
+            padding: 8px 18px;
+            background: #0f172a;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .hero {
+            background-image: url("image/background.png");
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px;
+            border-radius: 12px;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .search-box {
+            display: flex;
+            margin-bottom: 15px;
+        }
+
+        .search-box input {
+            padding: 12px;
+            width: 250px;
+            border-radius: 20px 0 0 20px;
+            border: none;
+            outline: none;
+        }
+
+        .search-box button {
+            padding: 12px 20px;
+            border: none;
+            background: #0f172a;
+            color: white;
+            border-radius: 0 20px 20px 0;
+            cursor: pointer;
+        }
+
+        .tags {
+            color: #555;
+        }
+
+        .hero-img {
+           width: 40%;
+           text-align: right;
+        }
+
+        .hero-img img {
+           width: 100%;
+           max-width: 420px;
+        }
+
+        .featured {
+            display: flex;
+            margin: 40px 8px;
+            background: rgb(241, 242, 237);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .featured img {
+            width: 40%;
+            border-radius: 12px;
+            margin: 20px 10px;
+        }
+
+        .featured-text {
+            padding: 30px;
+        }
+
+        .meta {
+            font-size: 14px;
+            color: gray;
+            margin: 10px 0;
+            
+        }
+
+        .cards {
+            margin: 40px 8px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 40px 60px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-color: rgb(65, 85, 87);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        .card span {
+            color: #1f2124bc;
+            font-weight: bold;
+            cursor: pointer;
+            align-items: end;
+        }
+
+        .download {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 40px 8px;
+            padding: 50px;
+            background-image: url(image/background.png);
+            border-radius: 20px;
+        }
+
+        .download-text h2 {
+            font-size: 32px;
+        }
+
+        .download-text span {
+            font-weight: bold;
+        }
+
+        .download-text button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: linear-gradient(to right,#0066ff ,#00cc66);
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .download-img img {
+            width: 400px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logo"><img src="image/logo.png"></div>
+    <nav>
+        <a href="#">Blog</a>
+        <a href="#">Archives</a>
+        <a href="#">Store</a>
+        <button class="btn">Get a Quote</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Let’s Explore<br>New Possibilities...</h1>
+        <div class="search-box">
+            <input type="text" placeholder="How to, etc..">
+            <button>Search</button>
+        </div>
+        <p class="tags">#Design &nbsp; #Develop &nbsp; #Market</p>
+    </div>
+
+    <div class="hero-img">
+    <img src="image/home.png" alt="Announcement Image">
+    </div>
+</section>
+
+<section class="featured">
+    <img src="image/robot.png" alt="">
+    <div class="featured-text">
+        <h2>Latest post heading sample tex..</h2>
+        <p class="meta">By Writer Name &nbsp;&nbsp; 23 Dec.</p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium atque vitae nostrum voluptas ab incidunt et, dignissimos aut omnis illo ex molestias, animi, excepturi minima aliquam! Adipisci dicta dolore sapiente.
+        </p>
+    </div>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <img src="image/example1.png">
+        <h3>Other post heading sample tex...</h3>
+        <p class="meta">By Writer Name &nbsp; 23 Dec.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <span>See full</span>
+    </div>
+
+    <div class="card">
+       <img src="image/example1.png">
+        <h3>Other post heading sample tex...</h3>
+        <p class="meta">By Writer Name &nbsp; 23 Dec.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <span>See full</span>
+    </div>
+
+    <div class="card">
+        <img src="image/example1.png">
+        <h3>Other post heading sample tex...</h3>
+        <p class="meta">By Writer Name &nbsp; 23 Dec.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <span>See full</span>
+    </div>
+</section>
+
+<section class="download">
+    <div class="download-text">
+        <h2>Download<br><span>Otarea Educore App</span></h2>
+        <p>For non stop learning</p>
+        <button>Download now</button>
+    </div>
+
+    <div class="download-img">
+        <img src="image/example2.png">
+    </div>
+</section>
+</body>
+</html>
